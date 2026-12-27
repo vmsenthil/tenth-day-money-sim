@@ -1,1 +1,1 @@
-# tenth-day-money-sim
+# Static Web Bundle
